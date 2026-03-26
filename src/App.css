@@ -1,0 +1,27 @@
+.main-layout {
+  display: flex; /* Alinea los hijos en horizontal */
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 20px;
+  padding: 20px;
+  height: calc(100vh - 80px); /* Ajusta según tu cabecera */
+}
+
+/* El Highway (la carretera) debe ocupar el espacio principal */
+.note-highway-container {
+  flex: 2; 
+  height: 100%;
+  background: #1a1a1a;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+/* El panel de control a la derecha */
+.right-panel {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  max-width: 400px;
+}

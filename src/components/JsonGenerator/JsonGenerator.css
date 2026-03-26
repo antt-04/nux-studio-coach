@@ -1,0 +1,130 @@
+.json-generator {
+  max-width: 600px;
+  margin: 1.5rem auto 0;
+  background: #1a1a2e;
+  border-radius: 16px;
+  padding: 1.5rem;
+  border: 1px solid #2d2d4e;
+}
+
+.json-generator h3 {
+  color: #a78bfa;
+  margin-bottom: 0.25rem;
+}
+
+.generator-hint {
+  color: #888;
+  font-size: 0.85rem;
+  margin-bottom: 1rem;
+}
+
+.generator-examples {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  margin-bottom: 1rem;
+  font-size: 0.8rem;
+  color: #888;
+}
+
+.generator-examples button {
+  background: #2d2d4e;
+  color: #a78bfa;
+  border: 1px solid #3d3d6e;
+  border-radius: 20px;
+  padding: 0.25rem 0.75rem;
+  font-size: 0.8rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.generator-examples button:hover {
+  background: #3d3d6e;
+}
+
+.generator-input {
+  width: 100%;
+  background: #0a0a0f;
+  color: white;
+  border: 1px solid #2d2d4e;
+  border-radius: 10px;
+  padding: 0.75rem;
+  font-size: 0.9rem;
+  resize: vertical;
+  margin-bottom: 1rem;
+  font-family: inherit;
+}
+
+.generator-input:focus {
+  outline: none;
+  border-color: #a78bfa;
+}
+
+.btn-generate {
+  width: 100%;
+  background: #7c3aed;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 0.75rem;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.btn-generate:hover:not(:disabled) {
+  background: #a78bfa;
+  color: #0a0a0f;
+}
+
+.btn-generate:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.generator-error {
+  color: #f87171;
+  margin-top: 0.75rem;
+  font-size: 0.9rem;
+}
+
+.generator-preview {
+  margin-top: 1rem;
+  background: #0a0a0f;
+  border-radius: 10px;
+  padding: 1rem;
+  border: 1px solid #34d399;
+}
+
+.generator-preview p {
+  margin-bottom: 0.75rem;
+  color: #34d399;
+}
+
+.preview-actions {
+  display: flex;
+  gap: 0.75rem;
+}
+
+.btn-apply {
+  flex: 1;
+  background: #34d399;
+  color: #0a0a0f;
+  border: none;
+  border-radius: 8px;
+  padding: 0.6rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.btn-discard {
+  flex: 1;
+  background: #2d2d4e;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 0.6rem;
+  cursor: pointer;
+}
